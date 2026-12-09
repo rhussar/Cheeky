@@ -1,14 +1,16 @@
 # Cheeky
 
-QuickBite is a food delivery demo for CIS 453. Browse sample restaurants, add items to a cart, and try the order flow with fictional data.
+QuickBite is a food delivery demo. Browse sample restaurants, pick a meal, and try the cart with fictional orders.
+
+![QuickBite’s demo storefront showing restaurant cards, search, and the cart.](docs/media/quickbite-demo.webp)
 
 ## Get started
 
-### Try it
+**[Download the QuickBite demo](https://github.com/rhussar/Cheeky/archive/refs/heads/main.zip)**
 
-Download the repository with **Code → Download ZIP**, extract it, and open `index.html` in your browser. The page fetches its UI libraries over the internet and shows **Demo Mode** with sample menus when the local API is off.
+Unzip the download, open `index.html`, and sign in with the demo account shown on the page. The demo loads its interface over the internet and uses sample menus and orders.
 
-### Run locally
+## Run locally
 
 You’ll need **Node.js with npm**. To run the Express API:
 
@@ -19,9 +21,9 @@ npm ci
 node backend-server.js
 ```
 
-Open `index.html` in your browser with the server running. The page will use the API at [localhost:3001](http://localhost:3001/api/health).
+Open `index.html` in your browser with the server running. Sign in with the sample account shown on the page. QuickBite will use the API at [localhost:3001](http://localhost:3001/api/health).
 
-### Use a coding agent
+## Use a coding agent
 
 ```text
 Open https://github.com/rhussar/Cheeky and show me QuickBite in Demo Mode first.
