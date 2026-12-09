@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="40" viewBox="0 0 270 40" role="img" aria-labelledby="label">
+  <title id="label">Download the QuickBite demo</title>
+  <rect width="270" height="40" rx="8" fill="#153caa"/>
+  <rect width="270" height="38" rx="8" fill="#1d4ed8"/>
+  <g transform="translate(15 11)"><path d="M8 2v9m-3.5-3.5L8 11l3.5-3.5M3 14h10" fill="none" stroke="#dbeafe" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="40" y="24.5" fill="#fff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="650">Download the QuickBite demo</text>
+</svg>

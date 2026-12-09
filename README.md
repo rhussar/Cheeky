@@ -6,7 +6,7 @@ QuickBite is a food delivery demo. Browse sample restaurants, pick a meal, and t
 
 ## Get started
 
-**[Download the QuickBite demo](https://github.com/rhussar/Cheeky/archive/refs/heads/main.zip)**
+[![Download the QuickBite demo](docs/media/get-started.svg)](https://github.com/rhussar/Cheeky/archive/refs/heads/main.zip)
 
 Unzip the download, open `index.html`, and sign in with the demo account shown on the page. The demo loads its interface over the internet and uses sample menus and orders.
 
@@ -25,8 +25,13 @@ Open `index.html` in your browser with the server running. Sign in with the samp
 
 ## Use a coding agent
 
+<details>
+<summary><strong>Show the setup prompt</strong></summary>
+
 ```text
 Open https://github.com/rhussar/Cheeky and show me QuickBite in Demo Mode first.
 Then start the local Express API, check /api/health, and show me how to switch the page to the API-backed restaurant list.
 Use sample data throughout.
 ```
+
+</details>
